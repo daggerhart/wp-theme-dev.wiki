@@ -1,3 +1,6 @@
+
+## Table of Contents
+
 1. [Setting Up Your Development Environment](Development-Environment)
 1. [Creating Themes with Underscores](Underscores-Theme)
 1. [WordPress Theme Structure At A Glance](Wordpress-Theme-Structure-at-a-Glance)
