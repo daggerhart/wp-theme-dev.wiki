@@ -115,5 +115,3 @@ There is no need to memorize how this function works, or what arguments it takes
 Whew. That's a lot. Good thing we don't need to memorize it.
 
 If you need to add a menu to your WordPress theme in the future, refer to the codex documentation on this function: [wp_nav_menu()](https://codex.wordpress.org/Function_Reference/wp_nav_menu)
-
-To see the exact changes you need to make, see this Git commit: [Header.php work to create a Bootstrap Navbar](https://github.com/daggerhart/Awesomesauce/commit/eef2ea0c0f86377d387553cd6856d94f661c83aa)

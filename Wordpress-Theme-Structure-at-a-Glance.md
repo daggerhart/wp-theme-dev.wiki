@@ -35,6 +35,4 @@ If we were to view an individual Post on the website, the theme files would load
 1. **sidebar.php** - Loaded by single.php with the `get_sidebar();` function.
 1. **footer.php** - Loaded by single.php with the `get_footer();` function.
 
-For a look at the exact changes you need to make to have a working sidebar, see this Git commit: [Working Sidebars](https://github.com/daggerhart/Awesomesauce/commit/d0abb973df853e393137701ad9190c057aba2779)
-
 [Next Page >> Adding Bootstrap to Underscores](Bootstrap-Underscores)
