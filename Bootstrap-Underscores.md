@@ -71,4 +71,4 @@ To make your sidebar work through your whole site, repeat the **index.php** sect
 * **single.php** - Template for an individual Post.
 
 
-To see the exact changes you need to make, see this Git commit: [Working Sidebars](https://github.com/daggerhart/Awesomesauce/commit/d0abb973df853e393137701ad9190c057aba2779)
+[Next Page >> HTML, CSS and Bootstrap](HTML-CSS-and-Bootstrap)

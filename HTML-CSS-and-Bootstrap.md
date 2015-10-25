@@ -365,3 +365,5 @@ We've just made our first Bootstrap page. It is completely responsive, and we on
 
 * [Bootstrap Grids](http://getbootstrap.com/css/#grid) - The fundamentals of the grid system.
 * [Bootstrap Responsive Utilities](http://getbootstrap.com/css/#responsive-utilities) - Additional grid-related utility classes.
+
+[Next Page >> Creating a Bootstrap Navbar in WordPress](Header-Navbar)

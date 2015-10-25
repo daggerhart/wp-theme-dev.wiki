@@ -49,3 +49,5 @@ Description: Description
 ```
 
 If you change the Theme Name or Description here, it will change the name in the WordPress Appearance section.
+
+[Next Page >> WordPress Theme Structure At A Glance](Wordpress-Theme-Structure-at-a-Glance)
